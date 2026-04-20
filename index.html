@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Task Manager</h1>
+
+<div class="container">
+    <input type="text" id="taskInput" placeholder="Enter task">
+    
+    <select id="priority">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+    </select>
+
+    <button onclick="addTask()">Add Task</button>
+</div>
+
+<h3 id="progress">Progress: 0%</h3>
+
+<ul id="taskList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
+
